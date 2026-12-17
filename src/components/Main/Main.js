@@ -27,110 +27,80 @@ const Main = () => {
             <div className="offer__scroll-container">
                 <div className="offer__list">
                     <section className="offer__list-item">
-                        <a href="">
-                            <div className="cards card1">
-                                <img src={card1} alt=""/>
-                                <span>Boas Festas</span>
-                            </div>  
-                        </a>
+                        <button type="button" className="cards card1">
+                            <img src={card1} alt=""/>
+                            <span>Boas Festas</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card2">
-                                <img src={card2} alt=""/>
-                                <span>Feitos para você</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card2">
+                            <img src={card2} alt=""/>
+                            <span>Feitos para você</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card3">
-                                <img src={card3} alt=""/>
-                                <span>Tendência</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card3">
+                            <img src={card3} alt=""/>
+                            <span>Tendência</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card4">
-                                <img src={card4} alt=""/>
-                                <span>Podcasts</span>
-                            </div>              
-                        </a>
+                        <button type="button" className="cards card4">
+                            <img src={card4} alt=""/>
+                            <span>Podcasts</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card5">
-                                <img src={card5} alt=""/>
-                                <span>Para Treinar</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card5">
+                            <img src={card5} alt=""/>
+                            <span>Para Treinar</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card6">
-                                <img src={card6} alt=""/>
-                                <span>Para Estudar</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card6">
+                            <img src={card6} alt=""/>
+                            <span>Para Estudar</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card7">
-                                <img src={card7} alt=""/>
-                                <span>Sertanejo</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card7">
+                            <img src={card7} alt=""/>
+                            <span>Sertanejo</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card8">
-                                <img src={card8} alt=""/>
-                                <span>Pagode</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card8">
+                            <img src={card8} alt=""/>
+                            <span>Pagode</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card9">
-                                <img src={card9} alt=""/>
-                                <span>Funk</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card9">
+                            <img src={card9} alt=""/>
+                            <span>Funk</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card10">
-                                <img src={card10} alt=""/>
-                                <span>MPB</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card10">
+                            <img src={card10} alt=""/>
+                            <span>MPB</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card11">
-                                <img src={card11} alt=""/>
-                                <span>Rock</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card11">
+                            <img src={card11} alt=""/>
+                            <span>Rock</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card12">
-                                <img src={card12} alt=""/>
-                                <span>Cultura Hip-Hop</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card12">
+                            <img src={card12} alt=""/>
+                            <span>Cultura Hip-Hop</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card13">
-                                <img src={card13} alt=""/>
-                                <span>Indie</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card13">
+                            <img src={card13} alt=""/>
+                            <span>Indie</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card14">
-                                <img src={card14} alt=""/>
-                                <span>Para Relaxar</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card14">
+                            <img src={card14} alt=""/>
+                            <span>Para Relaxar</span>
+                        </button>
                         
-                        <a href="">
-                            <div className="cards card15">
-                                <img src={card15} alt=""/>
-                                <span>Eletrônica/Dance</span>
-                            </div>
-                        </a>
+                        <button type="button" className="cards card15">
+                            <img src={card15} alt=""/>
+                            <span>Eletrônica/Dance</span>
+                        </button>
                     </section>
                 </div>
             </div>             
@@ -139,16 +109,16 @@ const Main = () => {
             <div className="grid-container">
                 <div className="artist-card" id="">
                     <div className="card-img">
-                        <img id="artist-img" className="artist-img"/>
+                        <img id="artist-img" className="artist-img" alt=""/>
                         <div className="play">
                             <span className="fa fa-solid fa-play"></span>
                         </div>
                     </div>
                     <div className="card-text">
-                        <a title="Foo Fighters" className="vst" href="">
+                        <span title="Foo Fighters" className="vst">
                             <span className="artist-name" id="artist-name">Foo Fighters</span>
                             <span className="artist-categorie">Artista</span>
-                        </a>
+                        </span>
                     </div>
                 </div>
             </div>

@@ -20,7 +20,7 @@ const Sidebar = () => {
                             </a>
                         </li>
                         <li>
-                            <a href="">
+                            <a href="#search-input">
                                 <span className="fa fa-search"></span>  
                                 <span>Buscar</span>
                             </a>
@@ -51,7 +51,7 @@ const Sidebar = () => {
                     </div>
                 </section>
                 <div className="cookies">
-                    <a href="">Cookies</a>
+                    <button type="button">Cookies</button>
                 </div>
 
                 <div className="languages">

@@ -29,10 +29,6 @@ jobs:
         run: npm ci
 
       - name: Gerar o build
-        # O projeto ainda tem avisos de acessibilidade do ESLint (links sem destino).
-        # Com CI=false eles aparecem no log sem bloquear o deploy.
-        env:
-          CI: false
         run: npm run build
 
       # O GitHub Pages não conhece as rotas do React. Com o 404.html igual ao

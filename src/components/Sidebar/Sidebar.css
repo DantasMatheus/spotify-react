@@ -142,14 +142,19 @@
     margin:25px 20px;
 }
 
-.sidebar .cookies a{
+.sidebar .cookies button{
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+    font-family: inherit;
     color:#fff;
     font-weight: 500;
     font-size:10px;
     text-decoration: none;
 }
 
-.sidebar .cookies a:hover{
+.sidebar .cookies button:hover{
     text-decoration: underline;
     color: green;
 }
