@@ -2,6 +2,8 @@
 
 Recriação da interface web do Spotify em React, feita como projeto de estudo e portfólio. O projeto começou na Imersão Front-end da Alura e continua evoluindo, com o objetivo de virar uma aplicação full stack com back-end em Spring Boot.
 
+**[Ver o projeto funcionando](https://dantasmatheus.github.io/spotify-react/)**
+
 > Projeto de estudo, sem fins comerciais e sem vínculo com o Spotify. A marca e o layout de referência pertencem aos seus donos.
 
 <!-- Print da tela: salve em docs/tela-inicial.png e troque este comentário por ![Tela inicial do projeto](docs/tela-inicial.png) -->
@@ -51,7 +53,7 @@ npm install
 npm start
 ```
 
-A aplicação abre em `http://localhost:3000`, e a página Sobre mim fica em `http://localhost:3000/sobre-mim`.
+A aplicação abre em `http://localhost:3000/spotify-react`, e a página Sobre mim fica em `http://localhost:3000/spotify-react/sobre-mim`.
 
 ## Próximas etapas
 
@@ -59,7 +61,7 @@ A aplicação abre em `http://localhost:3000`, e a página Sobre mim fica em `ht
 - [ ] Criar uma API REST em Spring Boot, organizada em controllers, services e repositories, para substituir o arquivo JSON
 - [ ] Guardar os dados em um banco de dados
 - [ ] Dar comportamento ao player de música
-- [ ] Publicar uma versão online para demonstração
+- [x] Publicar uma versão online, com deploy automático no GitHub Pages
 
 ## Autor
 
