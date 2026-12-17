@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# Spotify React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Recriação da interface web do Spotify em React, feita como projeto de estudo e portfólio. O projeto começou na Imersão Front-end da Alura e continua evoluindo, com o objetivo de virar uma aplicação full stack com back-end em Spring Boot.
 
-## Available Scripts
+> Projeto de estudo, sem fins comerciais e sem vínculo com o Spotify. A marca e o layout de referência pertencem aos seus donos.
 
-In the project directory, you can run:
+<!-- Print da tela: salve em docs/tela-inicial.png e troque este comentário por ![Tela inicial do projeto](docs/tela-inicial.png) -->
 
-### `npm start`
+## O que já está pronto
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Barra lateral** com navegação para Início, Buscar e Sobre mim, área de biblioteca e chamada para criar playlist
+- **Cabeçalho** com botões de voltar e avançar, campo de busca e botões de inscrição e login
+- **Tela inicial** com mensagem de boas-vindas e 15 cards de playlists por categoria
+- **Página Sobre mim**, acessada em `/sobre-mim`
+- **Player de música no rodapé** com informações da faixa, botões de reprodução, aleatório, repetir, barra de progresso e controle de volume
+- **Base de artistas** em `api-artists/artists.json`, preparada para ser servida pelo back-end
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Nesta etapa a interface é estática. A busca, a lista de artistas e o player ainda não têm comportamento, e é isso que as próximas etapas vão resolver.
 
-### `npm test`
+## Tecnologias
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- React 19, criado com Create React App
+- JavaScript, HTML e CSS, com um arquivo de estilo por componente
+- Bootstrap Icons
+- Testing Library, configurada para os testes
 
-### `npm run build`
+## Estrutura
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── App.js              # monta a página e escolhe entre a tela inicial e o Sobre mim
+├── components/
+│   ├── Header/         # navegação, busca e login
+│   ├── Sidebar/        # menu lateral e biblioteca
+│   ├── Main/           # tela inicial com os cards de playlists
+│   ├── About/          # página Sobre mim
+│   └── Footer/         # player de música
+└── assets/             # ícones e capas das playlists
+api-artists/
+└── artists.json        # dados dos artistas
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Como rodar
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Você precisa do Node.js instalado.
 
-### `npm run eject`
+```bash
+git clone https://github.com/DantasMatheus/spotify-react.git
+cd spotify-react
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+A aplicação abre em `http://localhost:3000`, e a página Sobre mim fica em `http://localhost:3000/sobre-mim`.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Próximas etapas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- [ ] Buscar artistas pelo campo de busca e exibir os resultados em cards
+- [ ] Criar uma API REST em Spring Boot, organizada em controllers, services e repositories, para substituir o arquivo JSON
+- [ ] Guardar os dados em um banco de dados
+- [ ] Dar comportamento ao player de música
+- [ ] Publicar uma versão online para demonstração
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Autor
 
-## Learn More
+Matheus Dantas, analista de sistemas pleno.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+[LinkedIn](https://www.linkedin.com/in/mdantas21/) · [GitHub](https://github.com/DantasMatheus)
