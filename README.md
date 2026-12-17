@@ -1,6 +1,6 @@
 # Spotify React
 
-Recriação da interface web do Spotify em React, feita como projeto de estudo e portfólio. O projeto começou na Imersão Front-end da Alura e continua evoluindo, com o objetivo de virar uma aplicação full stack com back-end em Spring Boot.
+Recriação da interface web do Spotify em React, feita como projeto de estudo e portfólio. O projeto começou na Imersão Front-end da Alura e continua evoluindo, com o objetivo de virar um portfólio full stack, onde o campo de busca encontra meus projetos públicos com a ajuda de um back-end em Spring Boot.
 
 **[Ver o projeto funcionando](https://dantasmatheus.github.io/spotify-react/)**
 
@@ -15,9 +15,9 @@ Recriação da interface web do Spotify em React, feita como projeto de estudo e
 - **Tela inicial** com mensagem de boas-vindas e 15 cards de playlists por categoria
 - **Página Sobre mim**, acessada em `/sobre-mim`
 - **Player de música no rodapé** com informações da faixa, botões de reprodução, aleatório, repetir, barra de progresso e controle de volume
-- **Base de artistas** em `api-artists/artists.json`, preparada para ser servida pelo back-end
+- **Base de artistas de exemplo** em `api-artists/artists.json`, da primeira versão do projeto
 
-Nesta etapa a interface é estática. A busca, a lista de artistas e o player ainda não têm comportamento, e é isso que as próximas etapas vão resolver.
+Nesta etapa a interface é estática. A busca e o player ainda não têm comportamento, e é isso que as próximas etapas vão resolver.
 
 ## Tecnologias
 
@@ -57,9 +57,10 @@ A aplicação abre em `http://localhost:3000/spotify-react`, e a página Sobre m
 
 ## Próximas etapas
 
-- [ ] Buscar artistas pelo campo de busca e exibir os resultados em cards
-- [ ] Criar uma API REST em Spring Boot, organizada em controllers, services e repositories, para substituir o arquivo JSON
-- [ ] Guardar os dados em um banco de dados
+- [ ] Transformar o campo de busca em uma busca pelos meus projetos públicos no GitHub, com os resultados em cards
+- [ ] Remover os logos do Spotify e criar uma identidade visual própria
+- [ ] Criar uma API REST em Spring Boot, organizada em controllers, services e repositories, que busca meus repositórios na API do GitHub e entrega os dados para a busca
+- [ ] Guardar os projetos em um banco de dados, para não depender de uma chamada ao GitHub a cada busca
 - [ ] Dar comportamento ao player de música
 - [x] Publicar uma versão online, com deploy automático no GitHub Pages
 
