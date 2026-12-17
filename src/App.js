@@ -8,7 +8,8 @@ import About from './components/About/About';
 
 
 function App() {
-  const isAboutPage = window.location.pathname.replace(/\/$/, '') === '/sobre-mim';
+  const currentPath = window.location.pathname.replace(process.env.PUBLIC_URL, '').replace(/\/$/, '');
+  const isAboutPage = currentPath === '/sobre-mim';
 
   return (
     <div>

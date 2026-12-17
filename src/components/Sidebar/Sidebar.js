@@ -8,13 +8,13 @@ const Sidebar = () => {
         <ul>
             <nav className="sidebar__navigation">
                 <div className="sidebar__logo">
-                    <a href="">
+                    <a href={`${process.env.PUBLIC_URL}/`}>
                         <img src={logo} alt="logo do spotify"/>
                     </a>
                 </div>
                     <ul>
                         <li>
-                            <a href="">
+                            <a href={`${process.env.PUBLIC_URL}/`}>
                                 <span className="fa fa-home"></span>  
                                 <span>Início</span>
                             </a>
@@ -26,7 +26,7 @@ const Sidebar = () => {
                             </a>
                         </li>
                         <li>
-                            <a href="/sobre-mim">
+                            <a href={`${process.env.PUBLIC_URL}/sobre-mim`}>
                                 <span className="fa fa-user"></span>
                                 <span>Sobre mim</span>
                             </a>
